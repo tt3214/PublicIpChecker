@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>PublicIpChecker</AssemblyName>
+    <RootNamespace>PublicIpChecker</RootNamespace>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>Public IP Checker</Product>
+    <Description>Shows your public IP address, approximate location and network, with your local address and router.</Description>
+  </PropertyGroup>
+  <Import Project="..\shared\Utility.props" />
+</Project>

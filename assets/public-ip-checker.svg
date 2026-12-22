@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Public IP Checker">
+  <rect width="256" height="256" rx="56" fill="#0369A1"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="128" cy="128" r="76"/>
+    <path d="M52 128h152M128 52c-24 22-36 47-36 76s12 54 36 76M128 52c24 22 36 47 36 76s-12 54-36 76"/>
+  </g>
+  <circle cx="128" cy="128" r="22" fill="#FFFFFF"/>
+</svg>
